@@ -1,14 +1,147 @@
 <!doctype html>
-<!-- Rastapopolix's user site: its root goes to Tessera's page (404.html redirects the old addresses). -->
+<!-- The Tessera family's front door (rastapopolix.github.io). Made by a script: scene, list and colours come from one table. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=/tessera/">
-<link rel="canonical" href="https://rastapopolix.github.io/tessera/">
-<title>Tessera</title>
+<title>The Tessera family: instruments for the M-VAVE FM-1</title>
+<meta name="description" content="Free firmwares for the M-VAVE FM-1 by Theo Dainis, and what goes with them. Pick the one that does what you want.">
+<link rel="canonical" href="https://rastapopolix.github.io/">
+<link rel="icon" href="img/tessera.svg" type="image/svg+xml">
+<meta property="og:title" content="The Tessera family">
+<meta property="og:description" content="Free instruments for the M-VAVE FM-1. Pick the one that does what you want.">
+<meta property="og:url" content="https://rastapopolix.github.io/">
+<meta property="og:image" content="https://rastapopolix.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>/* the look, and whether the water moves: the visitor's last choice, else night, moving unless they ask for less motion */
+(function (c) {
+  var look, water; try { look = localStorage.getItem("family-look"); water = localStorage.getItem("family-water"); } catch (e) {}
+  if (look === "day") c.add("day");
+  if (water ? water === "still" : matchMedia("(prefers-reduced-motion: reduce)").matches) c.add("still");
+})(document.documentElement.classList);</script>
+<style>
+@font-face { font-family: "Tessera Mono"; src: url("tessera-mono.woff") format("woff"); font-display: swap; }
+:root { --bg: #0a0a0a; --fg: #e6e0d0; --hi: #f4eedc; --lo: #c4bda9; --rule: #4a4638; --line: #ffd020; --scene: url("img/scene-night-move.png"); --tall: url("img/scene-night-tall-move.png"); color-scheme: dark; }
+.day { --bg: #ece8dc; --fg: #222; --hi: #000; --lo: #3c3830; --rule: #a89f88; --line: #222; --scene: url("img/scene-day-move.png"); --tall: url("img/scene-day-tall-move.png"); color-scheme: light; }
+.still { --scene: url("img/scene-night.png"); --tall: url("img/scene-night-tall.png"); } .still.day { --scene: url("img/scene-day.png"); --tall: url("img/scene-day-tall.png"); }
+.k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-wasen{--n:#c096ff;--d:#642882}
+[class*="k-"] { --ink: var(--n); } .day [class*="k-"] { --ink: var(--d); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 "Tessera Mono", ui-monospace, monospace; -webkit-text-size-adjust: 100%; }
+a { color: inherit; } a:focus-visible, button:focus-visible { outline: 2px solid var(--line); outline-offset: 2px; }
+h1, h2, h3 { font-weight: 400; color: var(--hi); margin: 0; text-transform: uppercase; }
+header, .sky p { text-transform: uppercase; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px; padding: 12px 4.1667%; }
+nav { display: flex; gap: 32px; } nav a, nav button { padding: 12px 0; font: inherit; color: inherit; background: none; border: 0; text-decoration: none; text-transform: inherit; white-space: nowrap; cursor: pointer; }
+nav a:hover, nav button:hover { color: var(--line); }
+.wrap { max-width: 1440px; margin: 0 auto; }
+.sky { position: relative; aspect-ratio: 240 / 110; background: var(--scene) 0 0 / 100% 100%; image-rendering: pixelated; }
+.sky .title { position: absolute; left: 4.1667%; top: 4%; }
+h1 { font-size: clamp(40px, 5vw, 72px); line-height: 1.11; } .title p { margin: 12px 0 0; font-size: clamp(16px, 1.67vw, 24px); line-height: 1.3; }
+.hot { position: absolute; color: var(--ink); text-decoration: none; } .hot span { position: absolute; white-space: nowrap; text-transform: uppercase; line-height: 1; padding: 6px; }
+.hot:hover span, .hot:focus-visible span { background: var(--ink); color: var(--bg); }
+main { max-width: 1248px; margin: 0 auto; padding: 72px 24px 56px; }
+h2 { font-size: 40px; line-height: 48px; margin-bottom: 24px; }
+ul { list-style: none; margin: 0; padding: 0; }
+.row { display: flex; align-items: center; gap: 24px; padding: 18px 0; border-top: 2px dotted var(--rule); text-decoration: none; }
+.row img { flex: none; } .d, .day .n { display: none; } .day .d { display: block; }
+.want { flex: 1 1 0; min-width: 0; } .want b { display: block; font-weight: 400; font-size: 24px; line-height: 28px; text-transform: uppercase; color: var(--hi); }
+.want i { display: block; margin-top: 6px; font: 16px/24px ui-monospace, Menlo, Consolas, monospace; color: var(--lo); }
+.name { flex: 0 0 170px; font-size: 24px; text-transform: uppercase; color: var(--ink); } .state { flex: 0 0 150px; text-transform: uppercase; color: var(--lo); }
+.row:hover b, .row:focus-visible b { color: var(--ink); }
+footer { max-width: 1200px; margin: 0 auto; padding: 40px 0 72px; border-top: 2px solid var(--line); display: flex; flex-wrap: wrap; gap: 32px 48px; }
+footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } footer p { margin: 0 0 8px; font: 16px/26px ui-monospace, Menlo, Consolas, monospace; }
+.boy { width: 96px; height: 96px; margin: 0 auto 56px; } .boy img { width: 96px; height: 96px; }
+@media (max-width: 1248px) { footer { margin: 0 24px; } }
+@media (max-width: 1180px) {   /* the title above the picture */
+  .hot { display: none; } .sky { aspect-ratio: auto; background: none; }
+  .sky .title { position: relative; left: 0; padding: 24px 4.1667% 0; z-index: 1; } h1 br { display: none; }
+  .sky::after { content: ""; display: block; aspect-ratio: 240 / 110; background: var(--scene) 0 0 / 100% 100%; image-rendering: pixelated; }
+}
+@media (max-width: 700px) {
+  header { padding: 8px 24px; } nav { gap: 16px; } nav a[href="#about"] { display: none; }
+  .sky { aspect-ratio: auto; background: none; } .sky::after { content: ""; display: block; aspect-ratio: 130 / 148; margin-top: -8%; background: var(--tall) 0 0 / 100% 100%; image-rendering: pixelated; }
+  .sky .title { padding: 16px 24px 0; } h1 br { display: inline; }
+  .sky::after { aspect-ratio: 130 / 148; margin-top: -8%; background-image: var(--tall); }
+  main { padding-top: 40px; } h2 { font-size: 32px; line-height: 40px; }
+  .row { flex-wrap: wrap; gap: 8px 20px; } .want { flex: 1 1 calc(100% - 90px); } .name { flex: 0 0 auto; margin-left: 84px; font-size: 16px; } .state { flex: 0 0 auto; }
+}
+</style>
 </head>
 <body>
-<p><a href="/tessera/">Tessera</a></p>
+<div class="wrap">
+  <header><span>By Theo Dainis</span><nav><a href="#pick">Which one?</a><a href="#about">About</a><button type="button" id="water">Still</button><button type="button" id="look">Day</button></nav></header>
+  <section class="sky" aria-label="The family, as one landscape">
+    <div class="title"><h1>The Tessera <br>family</h1><p>Instruments for the <span style="white-space:nowrap">M-VAVE FM-1</span></p></div>
+    <a class="hot k-tessera" href="https://rastapopolix.github.io/tessera/" style="left:31.250%;top:43.636%;width:5.417%;height:11.818%"><span style="top:0;left:50%;translate:-50% -100%">Tessera</span></a>
+    <a class="hot k-soft-wax" href="https://rastapopolix.github.io/soft-wax/" style="left:80.417%;top:5.455%;width:16.250%;height:32.727%"><span style="bottom:-6px;left:36%;translate:-50% 100%">Soft Wax</span></a>
+    <a class="hot k-reel" href="https://rastapopolix.github.io/reel/" style="left:40.000%;top:75.455%;width:22.083%;height:17.273%"><span style="bottom:0;left:50%;translate:-50% 100%">Reel</span></a>
+    <a class="hot k-rinse" href="https://rastapopolix.github.io/rinse/" style="left:49.583%;top:4.545%;width:13.333%;height:36.364%"><span style="top:8%;right:-10px;translate:100% 0">Rinse</span></a>
+    <a class="hot k-insular" href="https://rastapopolix.github.io/insular/" style="left:4.167%;top:37.273%;width:22.917%;height:18.182%"><span style="top:0;left:0;translate:0 -20%">Insular</span></a>
+    <a class="hot k-carpincho" href="https://rastapopolix.github.io/carpincho/" style="left:14.167%;top:69.091%;width:14.583%;height:25.455%"><span style="bottom:0;left:50%;translate:-50% 90%">Carpincho</span></a>
+    <a class="hot k-achuma" href="https://rastapopolix.github.io/achuma/" style="left:90.833%;top:38.182%;width:8.750%;height:25.455%"><span style="bottom:0;right:0;translate:0 100%">Achuma</span></a>
+    <a class="hot k-ferric" href="https://rastapopolix.github.io/ferric/" style="left:72.917%;top:40.000%;width:6.250%;height:26.364%"><span style="bottom:0;left:-6px;translate:-100% -20%">Ferric</span></a>
+    <a class="hot k-cosmati" href="https://rastapopolix.github.io/tessera/plugin/" style="left:43.333%;top:30.909%;width:6.250%;height:13.636%"><span style="top:-4px;left:50%;translate:-50% -100%">Cosmati</span></a>
+    <a class="hot k-spalla" href="https://rastapopolix.github.io/spalla/" style="left:60.417%;top:39.091%;width:6.250%;height:10.909%"><span style="top:0;right:-4px;translate:100% -10%">Spalla</span></a>
+    <a class="hot k-wasen" href="https://rastapopolix.github.io/wasen/" style="left:81.250%;top:65.455%;width:9.583%;height:10.000%"><span style="top:50%;left:-8px;translate:-100% -50%">Wasen</span></a>
+  </section>
+</div>
+<main id="pick">
+  <h2>I want to...</h2>
+  <ul>
+    <li><a class="row k-tessera" href="https://rastapopolix.github.io/tessera/">
+      <img class="n" src="img/tessera.svg" alt="" width="64" height="64"><img class="d" src="img/tessera-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Grow a whole piece from a few rules</b><i>Generators that listen to each other. Synth plays its own sounds; MIDI drives your gear.</i></span> <span class="name">Tessera</span> <span class="state">Released</span></a></li>
+    <li><a class="row k-soft-wax" href="https://rastapopolix.github.io/soft-wax/">
+      <img class="n" src="img/soft-wax.svg" alt="" width="64" height="64"><img class="d" src="img/soft-wax-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Play dub chords into a deep echo</b><i>One chord voice and a four-line delay you play.</i></span> <span class="name">Soft Wax</span> <span class="state">Released</span></a></li>
+    <li><a class="row k-reel" href="https://rastapopolix.github.io/reel/">
+      <img class="n" src="img/reel.svg" alt="" width="64" height="64"><img class="d" src="img/reel-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Layer loops that never line up</b><i>Six tape loops of notes, each its own length.</i></span> <span class="name">Reel</span> <span class="state">Test build</span></a></li>
+    <li><a class="row k-rinse" href="https://rastapopolix.github.io/rinse/">
+      <img class="n" src="img/rinse.svg" alt="" width="64" height="64"><img class="d" src="img/rinse-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Chop up a drum break</b><i>Sixteen slices, an 808 bass and a pad. Bring your own break.</i></span> <span class="name">Rinse</span> <span class="state">Test build</span></a></li>
+    <li><a class="row k-insular" href="https://rastapopolix.github.io/insular/">
+      <img class="n" src="img/insular.svg" alt="" width="64" height="64"><img class="d" src="img/insular-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Draw a sequence as a map</b><i>Build a small city and let signals walk its streets.</i></span> <span class="name">Insular</span> <span class="state">Test build</span></a></li>
+    <li><a class="row k-carpincho" href="https://rastapopolix.github.io/carpincho/">
+      <img class="n" src="img/carpincho.svg" alt="" width="64" height="64"><img class="d" src="img/carpincho-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Steer, and hear where it goes</b><i>Guide a capybara round a pond: where it swims is the harmony.</i></span> <span class="name">Carpincho</span> <span class="state">Test build</span></a></li>
+    <li><a class="row k-achuma" href="https://rastapopolix.github.io/achuma/">
+      <img class="n" src="img/achuma.svg" alt="" width="64" height="64"><img class="d" src="img/achuma-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Breed my phrases like plants</b><i>Cross two cacti and grow new phrases from them.</i></span> <span class="name">Achuma</span> <span class="state">Try online</span></a></li>
+    <li><a class="row k-ferric" href="https://rastapopolix.github.io/ferric/">
+      <img class="n" src="img/ferric.svg" alt="" width="64" height="64"><img class="d" src="img/ferric-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Find my way around a W/ tape</b><i>A remote, a map and a memory for W/, through crow.</i></span> <span class="name">Ferric</span> <span class="state">Test build</span></a></li>
+    <li><a class="row k-cosmati" href="https://rastapopolix.github.io/tessera/plugin/">
+      <img class="n" src="img/cosmati.svg" alt="" width="64" height="64"><img class="d" src="img/cosmati-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Stay on my computer</b><i>Tessera as a plugin or an app: eight tracks and extra engines.</i></span> <span class="name">Cosmati</span> <span class="state">Beta</span></a></li>
+    <li><a class="row k-spalla" href="https://rastapopolix.github.io/spalla/">
+      <img class="n" src="img/spalla.svg" alt="" width="64" height="64"><img class="d" src="img/spalla-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Remember what comes next, live</b><i>Plan a jam, then follow the countdown to every move.</i></span> <span class="name">Spalla</span> <span class="state">Web app</span></a></li>
+    <li><a class="row k-wasen" href="https://rastapopolix.github.io/wasen/">
+      <img class="n" src="img/wasen.svg" alt="" width="64" height="64"><img class="d" src="img/wasen-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Play a game</b><i>Steer a boat with the notes you play.</i></span> <span class="name">Wasen</span> <span class="state">Browser game</span></a></li>
+  </ul>
+</main>
+<footer id="about">
+  <div><h3>One at a time</h3><p>The FM-1 holds one firmware. Back up what you want to keep, install another from your browser, and come back whenever you like.</p></div>
+  <div><h3>Free and open</h3><p>GPL-3.0. The firmwares run on Tessera's FM-1 platform, which grew from Melodee by keremimo and Felucca by Leo Kuroshita. M-VAVE has no part in this project.</p></div>
+  <div><h3>No FM-1?</h3><p>Play <a href="https://rastapopolix.github.io/tessera/webapp/sim/">Tessera</a> or <a href="https://rastapopolix.github.io/soft-wax/sim/">Soft Wax</a> in your browser, start with <a href="https://rastapopolix.github.io/tessera/plugin/">Cosmati</a>, the plugin, or steer the boat in <a href="https://rastapopolix.github.io/wasen/">Wasen</a>.</p></div>
+</footer>
+<div class="boy"><img class="n" src="img/herdboy.png" alt="Theo Dainis's mark: a herdboy riding an ox home"><img class="d" src="img/herdboy-day.png" alt="Theo Dainis's mark: a herdboy riding an ox home"></div>
+<script>
+(function () {
+  var c = document.documentElement.classList;
+  function button(id, cls, off, on, key, a, b) {      // off, on: its word while cls is off, on; a, b: what is kept
+    var e = document.getElementById(id);
+    function word() { e.textContent = c.contains(cls) ? on : off; }
+    e.addEventListener("click", function () { var v = c.toggle(cls); try { localStorage.setItem(key, v ? b : a); } catch (x) {} word(); });
+    word();
+  }
+  button("look", "day", "Day", "Night", "family-look", "night", "day");
+  button("water", "still", "Still", "Moving", "family-water", "moving", "still");
+})();
+</script>
 </body>
 </html>
