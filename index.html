@@ -32,7 +32,7 @@ a { color: inherit; } a:focus-visible, button:focus-visible { outline: 2px solid
 h1, h2, h3 { font-weight: 400; color: var(--hi); margin: 0; text-transform: uppercase; }
 header, .sky p { text-transform: uppercase; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px; padding: 12px 4.1667%; }
-nav { display: flex; gap: 32px; } nav a, nav button { padding: 12px 0; font: inherit; color: inherit; background: none; border: 0; text-decoration: none; text-transform: inherit; cursor: pointer; }
+nav { display: flex; gap: 32px; } nav a, nav button { padding: 12px 0; font: inherit; color: inherit; background: none; border: 0; text-decoration: none; text-transform: inherit; white-space: nowrap; cursor: pointer; }
 nav a:hover, nav button:hover { color: var(--line); }
 .wrap { max-width: 1440px; margin: 0 auto; }
 .sky { position: relative; aspect-ratio: 240 / 110; background: var(--scene) 0 0 / 100% 100%; image-rendering: pixelated; }
@@ -59,7 +59,7 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
   .sky::after { content: ""; display: block; aspect-ratio: 240 / 110; background: var(--scene) 0 0 / 100% 100%; image-rendering: pixelated; }
 }
 @media (max-width: 700px) {
-  header { padding: 8px 24px; } nav { gap: 16px; }
+  header { padding: 8px 24px; } nav { gap: 16px; } nav a[href="#about"] { display: none; }
   .sky { aspect-ratio: auto; background: none; } .sky::after { content: ""; display: block; aspect-ratio: 130 / 148; margin-top: -8%; background: var(--tall) 0 0 / 100% 100%; image-rendering: pixelated; }
   .sky .title { padding: 16px 24px 0; } h1 br { display: inline; }
   .sky::after { aspect-ratio: 130 / 148; margin-top: -8%; background-image: var(--tall); }
