@@ -21,9 +21,9 @@
 })(document.documentElement.classList);</script>
 <style>
 @font-face { font-family: "Tessera Mono"; src: url("tessera-mono.woff") format("woff"); font-display: swap; }
-:root { --bg: #0a0a0a; --fg: #e6e0d0; --hi: #f4eedc; --lo: #c4bda9; --rule: #4a4638; --line: #ffd020; --scene: url("img/scene-night-move.png"); --tall: url("img/scene-night-tall-move.png"); color-scheme: dark; }
-.day { --bg: #ece8dc; --fg: #222; --hi: #000; --lo: #3c3830; --rule: #a89f88; --line: #222; --scene: url("img/scene-day-move.png"); --tall: url("img/scene-day-tall-move.png"); color-scheme: light; }
-.still { --scene: url("img/scene-night.png"); --tall: url("img/scene-night-tall.png"); } .still.day { --scene: url("img/scene-day.png"); --tall: url("img/scene-day-tall.png"); }
+:root { --bg: #0a0a0a; --fg: #e6e0d0; --hi: #f4eedc; --lo: #c4bda9; --rule: #4a4638; --line: #ffd020; --scene: url("img/scene-night-move.png"); --open: url("img/scene-night-open-move.png"); --tall: url("img/scene-night-tall-move.png"); color-scheme: dark; }
+.day { --bg: #ece8dc; --fg: #222; --hi: #000; --lo: #3c3830; --rule: #a89f88; --line: #222; --scene: url("img/scene-day-move.png"); --open: url("img/scene-day-open-move.png"); --tall: url("img/scene-day-tall-move.png"); color-scheme: light; }
+.still { --scene: url("img/scene-night.png"); --open: url("img/scene-night-open.png"); --tall: url("img/scene-night-tall.png"); } .still.day { --scene: url("img/scene-day.png"); --open: url("img/scene-day-open.png"); --tall: url("img/scene-day-tall.png"); }
 .k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-wasen{--n:#c096ff;--d:#642882}
 [class*="k-"] { --ink: var(--n); } .day [class*="k-"] { --ink: var(--d); }
 * { box-sizing: border-box; }
@@ -53,10 +53,10 @@ footer { max-width: 1200px; margin: 0 auto; padding: 40px 0 72px; border-top: 2p
 footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } footer p { margin: 0 0 8px; font: 16px/26px ui-monospace, Menlo, Consolas, monospace; }
 .boy { width: 96px; height: 96px; margin: 0 auto 56px; } .boy img { width: 96px; height: 96px; }
 @media (max-width: 1248px) { footer { margin: 0 24px; } }
-@media (max-width: 1180px) {   /* the title above the picture */
+@media (max-width: 1180px) {   /* the title above the picture: the open sky, the rain at the left */
   .hot { display: none; } .sky { aspect-ratio: auto; background: none; }
   .sky .title { position: relative; left: 0; padding: 24px 4.1667% 0; z-index: 1; } h1 br { display: none; }
-  .sky::after { content: ""; display: block; aspect-ratio: 240 / 110; background: var(--scene) 0 0 / 100% 100%; image-rendering: pixelated; }
+  .sky::after { content: ""; display: block; aspect-ratio: 240 / 110; background: var(--open) 0 0 / 100% 100%; image-rendering: pixelated; }
 }
 @media (max-width: 700px) {
   header { padding: 8px 24px; } nav { gap: 16px; } nav a[href="#about"] { display: none; }
@@ -74,7 +74,7 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
   <section class="sky" aria-label="The family, as one landscape">
     <div class="title"><h1>The Tessera <br>family</h1><p>Instruments for the <span style="white-space:nowrap">M-VAVE FM-1</span></p></div>
     <a class="hot k-tessera" href="https://rastapopolix.github.io/tessera/" style="left:31.250%;top:43.636%;width:5.417%;height:11.818%"><span style="top:0;left:50%;translate:-50% -100%">Tessera</span></a>
-    <a class="hot k-soft-wax" href="https://rastapopolix.github.io/soft-wax/" style="left:80.417%;top:5.455%;width:16.250%;height:32.727%"><span style="bottom:-6px;left:36%;translate:-50% 100%">Soft Wax</span></a>
+    <a class="hot k-soft-wax" href="https://rastapopolix.github.io/soft-wax/" style="left:82.083%;top:7.273%;width:12.917%;height:28.182%"><span style="bottom:-6px;left:36%;translate:-50% 100%">Soft Wax</span></a>
     <a class="hot k-reel" href="https://rastapopolix.github.io/reel/" style="left:40.000%;top:75.455%;width:22.083%;height:17.273%"><span style="bottom:0;left:50%;translate:-50% 100%">Reel</span></a>
     <a class="hot k-rinse" href="https://rastapopolix.github.io/rinse/" style="left:49.583%;top:4.545%;width:13.333%;height:36.364%"><span style="top:8%;right:-10px;translate:100% 0">Rinse</span></a>
     <a class="hot k-insular" href="https://rastapopolix.github.io/insular/" style="left:4.167%;top:37.273%;width:22.917%;height:18.182%"><span style="top:0;left:0;translate:0 -20%">Insular</span></a>
