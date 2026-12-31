@@ -24,7 +24,7 @@
 :root { --bg: #0a0a0a; --fg: #e6e0d0; --hi: #f4eedc; --lo: #c4bda9; --rule: #4a4638; --line: #ffd020; --scene: url("img/scene-night-move.png"); --open: url("img/scene-night-open-move.png"); --tall: url("img/scene-night-tall-move.png"); color-scheme: dark; }
 .day { --bg: #ece8dc; --fg: #222; --hi: #000; --lo: #3c3830; --rule: #a89f88; --line: #222; --scene: url("img/scene-day-move.png"); --open: url("img/scene-day-open-move.png"); --tall: url("img/scene-day-tall-move.png"); color-scheme: light; }
 .still { --scene: url("img/scene-night.png"); --open: url("img/scene-night-open.png"); --tall: url("img/scene-night-tall.png"); } .still.day { --scene: url("img/scene-day.png"); --open: url("img/scene-day-open.png"); --tall: url("img/scene-day-tall.png"); }
-.k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-wasen{--n:#c096ff;--d:#642882}
+.k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-unari{--n:#ffe296;--d:#643c08}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-wasen{--n:#c096ff;--d:#642882}
 [class*="k-"] { --ink: var(--n); } .day [class*="k-"] { --ink: var(--d); }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 "Tessera Mono", ui-monospace, monospace; -webkit-text-size-adjust: 100%; }
@@ -81,9 +81,10 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
     <a class="hot k-carpincho" href="https://rastapopolix.github.io/carpincho/" style="left:14.167%;top:69.091%;width:14.583%;height:25.455%"><span style="bottom:0;left:50%;translate:-50% 90%">Carpincho</span></a>
     <a class="hot k-achuma" href="https://rastapopolix.github.io/achuma/" style="left:90.833%;top:38.182%;width:8.750%;height:25.455%"><span style="bottom:0;right:0;translate:0 100%">Achuma</span></a>
     <a class="hot k-ferric" href="https://rastapopolix.github.io/ferric/" style="left:72.917%;top:40.000%;width:6.250%;height:26.364%"><span style="bottom:0;left:-6px;translate:-100% -20%">Ferric</span></a>
+    <a class="hot k-unari" href="https://rastapopolix.github.io/unari/" style="left:84.583%;top:64.545%;width:7.917%;height:20.000%"><span style="top:50%;right:-8px;translate:100% -10%">Unari</span></a>
     <a class="hot k-cosmati" href="https://rastapopolix.github.io/tessera/plugin/" style="left:43.333%;top:30.909%;width:6.250%;height:13.636%"><span style="top:-4px;left:50%;translate:-50% -100%">Cosmati</span></a>
     <a class="hot k-spalla" href="https://rastapopolix.github.io/spalla/" style="left:60.417%;top:39.091%;width:6.250%;height:10.909%"><span style="top:0;right:-4px;translate:100% -10%">Spalla</span></a>
-    <a class="hot k-wasen" href="https://rastapopolix.github.io/wasen/" style="left:81.250%;top:65.455%;width:9.583%;height:10.000%"><span style="top:50%;left:-8px;translate:-100% -50%">Wasen</span></a>
+    <a class="hot k-wasen" href="https://rastapopolix.github.io/wasen/" style="left:69.583%;top:68.182%;width:9.583%;height:10.000%"><span style="top:50%;left:-8px;translate:-100% -50%">Wasen</span></a>
   </section>
 </div>
 <main id="pick">
@@ -113,6 +114,9 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
     <li><a class="row k-ferric" href="https://rastapopolix.github.io/ferric/">
       <img class="n" src="img/ferric.svg" alt="" width="64" height="64"><img class="d" src="img/ferric-day.svg" alt="" width="64" height="64">
       <span class="want"><b>Find my way around a W/ tape</b><i>A remote, a map and a memory for W/, through crow.</i></span> <span class="name">Ferric</span> <span class="state">Test build</span></a></li>
+    <li><a class="row k-unari" href="https://rastapopolix.github.io/unari/">
+      <img class="n" src="img/unari.svg" alt="" width="64" height="64"><img class="d" src="img/unari-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Sink into a drone</b><i>Six strings you play by tuning them, in five kinds, from India to a furnace.</i></span> <span class="name">Unari</span> <span class="state">Coming soon</span></a></li>
     <li><a class="row k-cosmati" href="https://rastapopolix.github.io/tessera/plugin/">
       <img class="n" src="img/cosmati.svg" alt="" width="64" height="64"><img class="d" src="img/cosmati-day.svg" alt="" width="64" height="64">
       <span class="want"><b>Stay on my computer</b><i>Tessera as a plugin or an app: eight tracks and extra engines.</i></span> <span class="name">Cosmati</span> <span class="state">Beta</span></a></li>
