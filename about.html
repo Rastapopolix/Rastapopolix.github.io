@@ -1,0 +1,153 @@
+<!doctype html>
+<!-- About Theo Dainis (rastapopolix.github.io/about.html). Written by hand: the look and its colours are the front door's. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theo Dainis: who makes the Tessera family</title>
+<meta name="description" content="Theo Dainis designs the Tessera family of free firmwares for the M-VAVE FM-1. Synths, games, languages, Zen and cacti, from Christchurch, New Zealand.">
+<link rel="canonical" href="https://rastapopolix.github.io/about.html">
+<link rel="icon" href="img/tessera.svg" type="image/svg+xml">
+<meta property="og:title" content="Theo Dainis">
+<meta property="og:description" content="Who makes the Tessera family, and why.">
+<meta property="og:url" content="https://rastapopolix.github.io/about.html">
+<meta property="og:image" content="https://rastapopolix.github.io/img/about-land.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>/* the look: the visitor's last choice on any page of the family, else night */
+try { if (localStorage.getItem("family-look") === "day") document.documentElement.classList.add("day"); } catch (e) {}</script>
+<style>
+@font-face { font-family: "Tessera Mono"; src: url("tessera-mono.woff") format("woff"); font-display: swap; }
+:root { --bg: #0a0a0a; --fg: #e6e0d0; --hi: #f4eedc; --lo: #c4bda9; --rule: #4a4638; --line: #ffd020; color-scheme: dark; }
+.day { --bg: #ece8dc; --fg: #222; --hi: #000; --lo: #3c3830; --rule: #a89f88; --line: #222; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 ui-monospace, Menlo, Consolas, monospace; -webkit-text-size-adjust: 100%; }
+img { display: block; width: 100%; height: auto; }
+a { color: var(--hi); text-decoration-color: var(--line); text-underline-offset: 4px; } a:hover { color: var(--line); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--line); outline-offset: 2px; }
+header, h1, h2, h3, .go { font-family: "Tessera Mono", ui-monospace, monospace; font-weight: 400; text-transform: uppercase; }
+h1, h2, h3 { color: var(--hi); margin: 0; }
+header { max-width: 1248px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px; padding: 12px 24px; font-size: 16px; line-height: 1.5; }
+nav { display: flex; gap: 32px; }
+header a, header button { padding: 12px 0; font: inherit; color: inherit; background: none; border: 0; text-decoration: none; text-transform: inherit; white-space: nowrap; cursor: pointer; }
+header a:hover, header button:hover { color: var(--line); }
+main { max-width: 1248px; margin: 0 auto; padding: 0 24px; }
+.top { position: relative; } .top h1 { position: absolute; left: 32px; top: 24px; color: #f4eedc; font-size: clamp(40px, 5vw, 72px); line-height: 1.11; text-shadow: 3px 3px 0 #0a0a0a; }
+section { padding: 64px 0; border-bottom: 2px dotted var(--rule); } section:last-of-type { border: 0; }
+h2 { font-size: 40px; line-height: 48px; margin-bottom: 20px; } h3 { font-size: 24px; line-height: 28px; margin-bottom: 8px; }
+p { margin: 0 0 18px; max-width: 66ch; } p:last-child { margin-bottom: 0; }
+.lead { font-size: 20px; line-height: 1.6; color: var(--hi); }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) var(--pic, 300px); gap: 56px; align-items: center; }
+figure { margin: 0; } figure.wide { margin-top: 40px; } figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--lo); }
+.side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; } .land { grid-template-columns: minmax(0, 1fr) 480px; } .land img { image-rendering: pixelated; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; } iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
+.nb { white-space: nowrap; }
+.two p { max-width: none; font-size: clamp(16px, 1.6vw, 22px); text-box: trim-both cap alphabetic; margin-bottom: 30px; } .two p:last-child { margin-bottom: 0; } .two .lead { font-size: clamp(20px, 2.3vw, 33px); line-height: 1.5; }
+.wide { margin: 40px 0 0; }
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 40px; } .three p { max-width: none; }
+.facts { gap: 48px; margin-top: 32px; }
+.end { text-align: center; padding: 8px 0 72px; } .end p { margin: 0 auto 16px; } .go { font-size: 24px; line-height: 32px; }
+.boy { width: 96px; height: 96px; margin: 0 auto 32px; image-rendering: pixelated; } .d, .day .n { display: none; } .day .d { display: block; }
+@media (max-width: 1100px) { .side, .land { grid-template-columns: minmax(0, 1fr); gap: 32px; } .land figure { max-width: 480px; } }
+@media (max-width: 900px) {
+  .two { grid-template-columns: minmax(0, 1fr); gap: 32px; } .two img { max-width: 380px; }
+  .facts { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}
+@media (max-width: 700px) {
+  body { font-size: 16px; } header { padding: 8px 24px; font-size: 13px; gap: 0 16px; } nav { gap: 16px; } section { padding: 44px 0; }
+  .top { margin: 0 -24px; } .top img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 58% 50%; } .top h1 { left: 24px; top: 16px; }
+  h2 { font-size: 32px; line-height: 40px; } .two p { font-size: 16px; } .two .lead { font-size: 18px; line-height: 1.6; }
+  .pair, .plants { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<header><a href="./">The Tessera family</a><nav><a href="./#pick">Which one?</a><button type="button" id="look">Day</button></nav></header>
+<main>
+  <div class="top"><img src="img/about-land.jpg" width="2000" height="960" alt="A lone mountain at dusk, with a vehicle track curving towards it through golden tussock"><h1>Theo Dainis</h1></div>
+
+  <section class="two" id="intro">
+    <div>
+      <p class="lead">I'm Theo Dainis, also known as Māris Dainis, from Ōtautahi Christchurch in Aotearoa New Zealand. I design the Tessera family: free firmwares for the M-VAVE <span class="nb">FM-1</span>, a small synthesiser.</p>
+      <p>I've been using and building synthesisers for the past 15 years, and I'm passionate about modular and open source. I love the DIY side: building things, and learning how music hardware works on the inside.</p>
+    </div>
+    <img src="img/about-portrait.png" width="1200" height="1200" alt="Theo's face drawn in fine contour lines on the label of a record">
+  </section>
+
+  <section class="side land">
+    <div>
+    <h2>Why I make these</h2>
+    <p>I've had ideas for music-making tools floating around in my head for a long time, but not the coding experience to make them myself. Then I discovered AI-assisted coding, just as the FM-1 arrived. Now I can bring those ideas to life.</p>
+    <p>What started as <a href="https://rastapopolix.github.io/tessera/">Tessera</a> has grown into a family. Each firmware is built on the Tessera platform and focuses on a single idea, and they all share one design language and look. My day job is in technical writing and web design, and that shapes the choices I make as much as the synths do.</p>
+    <p>All of this is feeding into something further off: a dedicated hardware platform I'm designing, to host Tessera and firmwares like it.</p>
+    </div>
+    <figure><img class="n" src="img/about-landscape.png" width="480" height="480" loading="lazy" alt="Tessera's LANDSCAPE page by night: a boat on the water, a bridge, green hills, a pink torii gate and a crescent moon"><img class="d" src="img/about-landscape-day.png" width="480" height="480" loading="lazy" alt="The same LANDSCAPE by day, in ink on pale paper"><figcaption>Tessera's landscape, drawn by the music.</figcaption></figure>
+  </section>
+
+  <section>
+    <div class="side">
+    <div>
+    <h2>The synths</h2>
+    <p>I got into synths through Elektron: first the Monomachine, Machinedrum and Octatrack, and then more Elektrons after that.</p>
+    <p>My DIY journey began with the <span class="nb">MB-6582</span>, a synth based on the MIDIbox SID, with eight of the Commodore 64's sound chips in it. Then came the Shruthi XT and Ambika from Mutable Instruments, and a few more desktop synths, before I discovered the world of Eurorack.</p>
+    <p>Elektron and Mutable Instruments are still big influences, along with the world of monome and Whimsical Raps. <a href="https://rastapopolix.github.io/ferric/">Ferric</a> is a remote and a map for the W/ tape module.</p>
+    </div>
+    <figure><img src="img/about-builds.jpg" width="1200" height="715" loading="lazy" alt="A dark desk crowded with synths Theo has built, among them a black MB-6582 with a grid of red lights and an Ambika in a clear case"><figcaption>Some of my builds. The black one with the red lights is the <span class="nb">MB-6582</span>.</figcaption></figure>
+    </div>
+    <figure class="wide"><img src="img/about-studio.jpg" width="1600" height="932" loading="lazy" alt="Theo's studio at night: two tall cases of Eurorack modules on the left, a desk of Elektron machines on the right, and a wooden Buddha on top"><figcaption>More than half of what you see here is DIY.</figcaption></figure>
+  </section>
+
+  <section>
+    <h2>Listen</h2>
+    <div class="pair">
+      <figure><iframe src="https://www.youtube-nocookie.com/embed/GrFn0kVJt7A" title="Soft Wax 1.0 (FM-1): extended ambient dub techno jam" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <figcaption><a href="https://www.youtube.com/watch?v=GrFn0kVJt7A">An ambient dub techno jam</a> with <a href="https://rastapopolix.github.io/soft-wax/">Soft Wax</a>.</figcaption></figure>
+      <figure><iframe src="https://www.youtube-nocookie.com/embed/-CbERYkm47o" title="(C64) The Way of the Exploding Fist: Molom remix" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <figcaption><a href="https://www.youtube.com/watch?v=-CbERYkm47o">My remix of The Way of the Exploding Fist</a>, made as Molom.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>What else goes in</h2>
+    <div class="three facts">
+      <div><h3>Games</h3><p>Games from the 80s and 90s are a big inspiration. The Way of the Exploding Fist is one of those that started my love of the Commodore 64 and its SID chip. A more recent one is Kingdom Two Crowns: its gameplay, its artwork and its music.</p></div>
+      <div><h3>Languages</h3><p>I have a degree in Chinese and Applied Linguistics. I speak Chinese, and some Korean from living in Korea for four years. It shows mostly in the names: a tessera is a mosaic tile in Latin, and a <a href="https://rastapopolix.github.io/wasen/">wasen</a> is a wooden boat in Japanese.</p></div>
+      <div><h3>Zen and Asian motifs</h3><p>I've practised Zen Buddhism for over 20 years. My mark, the herdboy riding an ox home, comes from the Zen ox-herding pictures. Asian motifs turn up in Tessera's landscapes too: torii gates, pagodas, stone lanterns and, in some places, a seated Buddha.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>And cacti</h2>
+    <p>I've been growing cacti for over 20 years too. These days I grow, graft and breed Trichocereus, and the seeds from each year's harvest have paid for many of my synths and DIY builds.</p>
+    <p>They became a firmware as well. In <a href="https://rastapopolix.github.io/achuma/">Achuma</a> each plant is a phrase: cross two, hear their seedlings, and keep the ones you like.</p>
+    <div class="three plants">
+      <figure><img src="img/about-bloom.jpg" width="800" height="800" loading="lazy" alt="Tall columnar cacti covered in dozens of large white flowers, against a deep blue sky"><figcaption>Pachanoi in full bloom.</figcaption></figure>
+      <figure><img src="img/about-tips.jpg" width="900" height="900" loading="lazy" alt="Cactus tips seen from above, a grid of stars, crests and yellow variegation"><figcaption>Some of my own Trichocereus, from above.</figcaption></figure>
+      <figure><img src="img/about-graft.jpg" width="800" height="800" loading="lazy" alt="A cactus grafted onto a thin, leafy rootstock"><figcaption>Two Trichocereus tips grafted end to end, impaled on Pereskiopsis.</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="end">
+    <div class="boy"><img class="n" src="img/herdboy.png" width="96" height="96" alt="Theo's mark: a herdboy riding an ox home"><img class="d" src="img/herdboy-day.png" width="96" height="96" alt="Theo's mark: a herdboy riding an ox home"></div>
+    <p class="go"><a href="./#pick">Pick a firmware</a></p>
+    <p>Questions, ideas or something you've made? I'm <a href="https://www.reddit.com/user/rastapopolix">u/rastapopolix</a> on Reddit.</p>
+    <p><a href="https://www.youtube.com/@rastapopolix">YouTube</a> &nbsp; <a href="https://github.com/Rastapopolix">GitHub</a></p>
+  </div>
+</main>
+<script>
+(function () {
+  var c = document.documentElement.classList, e = document.getElementById("look");
+  function word() { e.textContent = c.contains("day") ? "Night" : "Day"; }
+  e.addEventListener("click", function () { var v = c.toggle("day"); try { localStorage.setItem("family-look", v ? "day" : "night"); } catch (x) {} word(); });
+  word();
+  /* the portrait is square and as tall as the words beside it: a wider picture makes them taller, so look for where the two meet */
+  var intro = document.getElementById("intro"), words = intro.firstElementChild;
+  function fit() {
+    var lo = 160, hi = 480, mid;
+    while (lo < hi) { mid = (lo + hi) >> 1; intro.style.setProperty("--pic", mid + "px"); if (words.offsetHeight <= mid) hi = mid; else lo = mid + 1; }
+    intro.style.setProperty("--pic", lo + "px");
+  }
+  fit(); addEventListener("resize", fit);
+})();
+</script>
+</body>
+</html>
