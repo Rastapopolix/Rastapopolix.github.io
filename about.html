@@ -37,7 +37,7 @@ h2 { font-size: 40px; line-height: 48px; margin-bottom: 20px; } h3 { font-size: 
 p { margin: 0 0 18px; max-width: 66ch; } p:last-child { margin-bottom: 0; }
 .lead { font-size: 20px; line-height: 1.6; color: var(--hi); }
 .two { display: grid; grid-template-columns: minmax(0, 1fr) var(--pic, 300px); gap: 56px; align-items: center; }
-figure { margin: 0; } figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--lo); }
+figure { margin: 0; } figure.wide { margin-top: 40px; } figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--lo); }
 .side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; } .land { grid-template-columns: minmax(0, 1fr) 480px; } .land img { image-rendering: pixelated; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; } iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
 .nb { white-space: nowrap; }
@@ -80,7 +80,7 @@ figure { margin: 0; } figcaption { margin-top: 12px; font-size: 15px; line-heigh
     <p>What started as <a href="https://rastapopolix.github.io/tessera/">Tessera</a> has grown into a family. Each firmware is built on the Tessera platform and focuses on a single idea, and they all share one design language and look. My day job is in technical writing and web design, and that shapes the choices I make as much as the synths do.</p>
     <p>All of this is feeding into something further off: a dedicated hardware platform I'm designing, to host Tessera and firmwares like it.</p>
     </div>
-    <figure><img class="n" src="img/about-landscape.png" width="480" height="480" loading="lazy" alt="Tessera's LANDSCAPE page by night: a boat on dark water, a bridge, hills and a full moon"><img class="d" src="img/about-landscape-day.png" width="480" height="480" loading="lazy" alt="Tessera's LANDSCAPE page by day: a boat on pale water, a torii gate on a hill and the sun"><figcaption>Tessera's landscape, drawn by the music.</figcaption></figure>
+    <figure><img class="n" src="img/about-landscape.png" width="480" height="480" loading="lazy" alt="Tessera's LANDSCAPE page by night: a boat on the water, a bridge, green hills, a pink torii gate and a crescent moon"><img class="d" src="img/about-landscape-day.png" width="480" height="480" loading="lazy" alt="The same LANDSCAPE by day, in ink on pale paper"><figcaption>Tessera's landscape, drawn by the music.</figcaption></figure>
   </section>
 
   <section>
@@ -93,7 +93,7 @@ figure { margin: 0; } figcaption { margin-top: 12px; font-size: 15px; line-heigh
     </div>
     <figure><img src="img/about-builds.jpg" width="1200" height="715" loading="lazy" alt="A dark desk crowded with synths Theo has built, among them a black MB-6582 with a grid of red lights and an Ambika in a clear case"><figcaption>Some of my builds. The black one with the red lights is the <span class="nb">MB-6582</span>.</figcaption></figure>
     </div>
-    <img class="wide" src="img/about-studio.jpg" width="1600" height="932" loading="lazy" alt="Theo's studio at night: two tall cases of Eurorack modules on the left, a desk of Elektron machines on the right, and a wooden Buddha on top">
+    <figure class="wide"><img src="img/about-studio.jpg" width="1600" height="932" loading="lazy" alt="Theo's studio at night: two tall cases of Eurorack modules on the left, a desk of Elektron machines on the right, and a wooden Buddha on top"><figcaption>More than half of what you see here is DIY.</figcaption></figure>
   </section>
 
   <section>
