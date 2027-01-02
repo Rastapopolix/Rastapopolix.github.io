@@ -24,7 +24,7 @@
 :root { --bg: #0a0a0a; --fg: #e6e0d0; --hi: #f4eedc; --lo: #c4bda9; --rule: #4a4638; --line: #ffd020; --scene: url("img/scene-night-move.png"); --open: url("img/scene-night-open-move.png"); --tall: url("img/scene-night-tall-move.png"); color-scheme: dark; }
 .day { --bg: #ece8dc; --fg: #222; --hi: #000; --lo: #3c3830; --rule: #a89f88; --line: #222; --scene: url("img/scene-day-move.png"); --open: url("img/scene-day-open-move.png"); --tall: url("img/scene-day-tall-move.png"); color-scheme: light; }
 .still { --scene: url("img/scene-night.png"); --open: url("img/scene-night-open.png"); --tall: url("img/scene-night-tall.png"); } .still.day { --scene: url("img/scene-day.png"); --open: url("img/scene-day-open.png"); --tall: url("img/scene-day-tall.png"); }
-.k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-strofa{--n:#c096ff;--d:#642882}.k-unari{--n:#ffe296;--d:#643c08}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-wasen{--n:#f0f0f0;--d:#000000}
+.k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-strofa{--n:#c096ff;--d:#642882}.k-unari{--n:#ffe296;--d:#643c08}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-taccola{--n:#b8bccc;--d:#40445a}.k-wasen{--n:#f0f0f0;--d:#000000}
 [class*="k-"] { --ink: var(--n); } .day [class*="k-"] { --ink: var(--d); }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 "Tessera Mono", ui-monospace, monospace; -webkit-text-size-adjust: 100%; }
@@ -52,7 +52,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .rig { margin-top: 72px; } .rig p { margin: 0 0 8px; font: 16px/26px ui-monospace, Menlo, Consolas, monospace; } .rig .lead { max-width: 820px; margin-bottom: 32px; font-size: 18px; line-height: 28px; }
 .cols { display: flex; flex-wrap: wrap; gap: 32px 48px; } .cols div { flex: 1 1 300px; } .rig .who { margin-top: 32px; padding-top: 18px; border-top: 2px dotted var(--rule); }
 .who a { color: var(--ink); white-space: nowrap; }
-.cols h3 a { color: var(--ink); }
+.cols h3 a, .cols p a[class] { color: var(--ink); }
 footer { max-width: 1200px; margin: 0 auto; padding: 40px 0 72px; border-top: 2px solid var(--line); display: flex; flex-wrap: wrap; gap: 32px 48px; }
 footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } footer p { margin: 0 0 8px; font: 16px/26px ui-monospace, Menlo, Consolas, monospace; }
 .boy { width: 96px; height: 96px; margin: 0 auto 56px; } .boy img { width: 96px; height: 96px; }
@@ -78,7 +78,7 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
   <header><a class="by" href="about.html">By Theo Dainis</a><nav><a href="#pick">Which one?</a><a href="#rig">With your gear</a><a href="#about">Good to know</a><button type="button" id="water">Still</button><button type="button" id="look">Day</button></nav></header>
   <section class="sky" aria-label="The family, as one landscape">
     <div class="title"><h1>The Tessera <br>family</h1><p>Instruments for the <span style="white-space:nowrap">M-VAVE FM-1</span></p></div>
-    <a class="hot k-tessera" href="https://rastapopolix.github.io/tessera/" style="left:31.250%;top:43.636%;width:5.417%;height:11.818%"><span style="top:0;left:50%;translate:-50% -100%">Tessera</span></a>
+    <a class="hot k-tessera" href="https://rastapopolix.github.io/tessera/" style="left:31.250%;top:46.364%;width:5.417%;height:9.091%"><span style="top:0;left:0;translate:-100% -50%">Tessera</span></a>
     <a class="hot k-soft-wax" href="https://rastapopolix.github.io/soft-wax/" style="left:82.083%;top:7.273%;width:12.917%;height:28.182%"><span style="top:32%;left:-10px;translate:-100% -50%">Soft Wax</span></a>
     <a class="hot k-reel" href="https://rastapopolix.github.io/reel/" style="left:40.000%;top:75.455%;width:22.083%;height:17.273%"><span style="bottom:0;left:50%;translate:-50% 100%">Reel</span></a>
     <a class="hot k-rinse" href="https://rastapopolix.github.io/rinse/" style="left:49.583%;top:4.545%;width:13.333%;height:36.364%"><span style="top:8%;right:-10px;translate:100% 0">Rinse</span></a>
@@ -90,6 +90,7 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
     <a class="hot k-unari" href="https://rastapopolix.github.io/unari/" style="left:84.583%;top:64.545%;width:7.917%;height:20.000%"><span style="top:50%;right:-8px;translate:100% -10%">Unari</span></a>
     <a class="hot k-cosmati" href="https://rastapopolix.github.io/tessera/plugin/" style="left:43.333%;top:30.909%;width:6.250%;height:13.636%"><span style="top:-4px;left:50%;translate:-50% -100%">Cosmati</span></a>
     <a class="hot k-spalla" href="https://rastapopolix.github.io/spalla/" style="left:60.417%;top:39.091%;width:6.250%;height:10.909%"><span style="top:0;right:-4px;translate:100% -10%">Spalla</span></a>
+    <a class="hot k-taccola" href="https://rastapopolix.github.io/taccola/" style="left:32.500%;top:40.000%;width:4.583%;height:6.364%"><span style="top:0;left:50%;translate:-50% -82%">Taccola</span></a>
     <a class="hot k-wasen" href="https://rastapopolix.github.io/wasen/" style="left:69.583%;top:68.182%;width:9.583%;height:10.000%"><span style="top:50%;left:-8px;translate:-100% -50%">Wasen</span></a>
   </section>
 </div>
@@ -132,6 +133,9 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
     <li><a class="row k-spalla" href="https://rastapopolix.github.io/spalla/">
       <img class="n" src="img/spalla.svg" alt="" width="64" height="64"><img class="d" src="img/spalla-day.svg" alt="" width="64" height="64">
       <span class="want"><b>Remember what comes next, live</b><i>Plan a jam, then follow the countdown to every move.</i></span> <span class="name">Spalla</span> <span class="state">Web app</span></a></li>
+    <li><a class="row k-taccola" href="https://rastapopolix.github.io/taccola/">
+      <img class="n" src="img/taccola.svg" alt="" width="64" height="64"><img class="d" src="img/taccola-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Draw voltages for my modular</b><i>Draw shapes and gates, and monome crow plays them. No FM-1 needed.</i></span> <span class="name">Taccola</span> <span class="state">Test build</span></a></li>
     <li><a class="row k-wasen" href="https://rastapopolix.github.io/wasen/">
       <img class="n" src="img/wasen.svg" alt="" width="64" height="64"><img class="d" src="img/wasen-day.svg" alt="" width="64" height="64">
       <span class="want"><b>Play a game</b><i>Steer a boat with the notes you play.</i></span> <span class="name">Wasen</span> <span class="state">Browser game</span></a></li>
@@ -151,7 +155,7 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
     <p class="lead">An FM-1 can sit at the centre of a bigger setup, with no computer. Most of the family can play your other synths, and your modular too, through monome crow. As far as I know, no other FM-1 firmware talks to crow.</p>
     <div class="cols">
       <div><h3>MIDI</h3><p>Send parts to your synths and drum machines. Tessera MIDI goes deepest: eight tracks, and up to four USB devices on a powered hub.</p></div>
-      <div><h3>crow</h3><p>Send pitch, gates, triggers and clocks to your modular as voltages. Two inputs bring voltages back, to move the music from the rack.</p></div>
+      <div><h3>crow</h3><p>Send pitch, gates, triggers and clocks to your modular as voltages. Two inputs bring voltages back, to move the music from the rack. No FM-1? <a class="k-taccola" href="https://rastapopolix.github.io/taccola/">Taccola</a> draws voltages for crow from a web page.</p></div>
       <div><h3>Just Friends and W/</h3><p>Play them as polyphonic synths over crow's ii bus, chords included. <a class="k-ferric" href="https://rastapopolix.github.io/ferric/">Ferric</a> is a remote, a map and a memory for W/'s tape.</p></div>
     </div>
     <p class="who">Works with crow, Just Friends and W/: <a class="k-tessera" href="https://rastapopolix.github.io/tessera/midi/">Tessera MIDI</a>, <a class="k-soft-wax" href="https://rastapopolix.github.io/soft-wax/">Soft Wax</a>, <a class="k-reel" href="https://rastapopolix.github.io/reel/">Reel</a>, <a class="k-rinse" href="https://rastapopolix.github.io/rinse/">Rinse</a>, <a class="k-insular" href="https://rastapopolix.github.io/insular/">Insular</a>, <a class="k-carpincho" href="https://rastapopolix.github.io/carpincho/">Carpincho</a>, <a class="k-achuma" href="https://rastapopolix.github.io/achuma/">Achuma</a> and <a class="k-strofa" href="https://rastapopolix.github.io/strofa/">Strofa</a>.</p>
@@ -160,7 +164,7 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
 <footer id="about">
   <div><h3>One at a time</h3><p>The FM-1 holds one firmware. Back up what you want to keep, install another from your browser, and come back whenever you like.</p></div>
   <div><h3>Free and open</h3><p>GPL-3.0. The firmwares run on Tessera's FM-1 platform, which grew from Melodee by keremimo and Felucca by Leo Kuroshita. M-VAVE has no part in this project.</p></div>
-  <div><h3>No FM-1?</h3><p>Play <a href="https://rastapopolix.github.io/tessera/webapp/sim/">Tessera</a> or <a href="https://rastapopolix.github.io/soft-wax/sim/">Soft Wax</a> in your browser, start with <a href="https://rastapopolix.github.io/tessera/plugin/">Cosmati</a>, the plugin, or steer the boat in <a href="https://rastapopolix.github.io/wasen/">Wasen</a>.</p></div>
+  <div><h3>No FM-1?</h3><p>Play <a href="https://rastapopolix.github.io/tessera/webapp/sim/">Tessera</a> or <a href="https://rastapopolix.github.io/soft-wax/sim/">Soft Wax</a> in your browser, start with <a href="https://rastapopolix.github.io/tessera/plugin/">Cosmati</a>, the plugin, draw voltages for monome crow in <a href="https://rastapopolix.github.io/taccola/">Taccola</a>, or steer the boat in <a href="https://rastapopolix.github.io/wasen/">Wasen</a>.</p></div>
 </footer>
 <div class="boy"><img class="n" src="img/herdboy.png" alt="Theo Dainis's mark: a herdboy riding an ox home"><img class="d" src="img/herdboy-day.png" alt="Theo Dainis's mark: a herdboy riding an ox home"></div>
 <script>
