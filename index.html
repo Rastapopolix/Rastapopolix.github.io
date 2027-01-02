@@ -24,7 +24,7 @@
 :root { --bg: #0a0a0a; --fg: #e6e0d0; --hi: #f4eedc; --lo: #c4bda9; --rule: #4a4638; --line: #ffd020; --scene: url("img/scene-night-move.png"); --open: url("img/scene-night-open-move.png"); --tall: url("img/scene-night-tall-move.png"); color-scheme: dark; }
 .day { --bg: #ece8dc; --fg: #222; --hi: #000; --lo: #3c3830; --rule: #a89f88; --line: #222; --scene: url("img/scene-day-move.png"); --open: url("img/scene-day-open-move.png"); --tall: url("img/scene-day-tall-move.png"); color-scheme: light; }
 .still { --scene: url("img/scene-night.png"); --open: url("img/scene-night-open.png"); --tall: url("img/scene-night-tall.png"); } .still.day { --scene: url("img/scene-day.png"); --open: url("img/scene-day-open.png"); --tall: url("img/scene-day-tall.png"); }
-.k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-strofa{--n:#c096ff;--d:#642882}.k-unari{--n:#ffe296;--d:#643c08}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-taccola{--n:#b8bccc;--d:#40445a}.k-wasen{--n:#f0f0f0;--d:#000000}
+.k-tessera{--n:#ffd020;--d:#222222}.k-soft-wax{--n:#f0f0f0;--d:#000000}.k-reel{--n:#40e0d0;--d:#005054}.k-rinse{--n:#ff58b0;--d:#8c102e}.k-insular{--n:#ff9028;--d:#643c08}.k-carpincho{--n:#88c0ff;--d:#1e328c}.k-achuma{--n:#60ff80;--d:#105422}.k-ferric{--n:#ffb0d8;--d:#8c102e}.k-strofa{--n:#c096ff;--d:#642882}.k-unari{--n:#ffe296;--d:#643c08}.k-cosmati{--n:#ffd020;--d:#643c08}.k-spalla{--n:#ff7064;--d:#8c102e}.k-taccola{--n:#b8bccc;--d:#40445a}.k-wasen{--n:#f0f0f0;--d:#000000}.k-maai{--n:#ffd020;--d:#8c102e}
 [class*="k-"] { --ink: var(--n); } .day [class*="k-"] { --ink: var(--d); }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 "Tessera Mono", ui-monospace, monospace; -webkit-text-size-adjust: 100%; }
@@ -141,6 +141,9 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
     <li><a class="row k-wasen" href="https://rastapopolix.github.io/wasen/">
       <img class="n" src="img/wasen.svg" alt="" width="64" height="64"><img class="d" src="img/wasen-day.svg" alt="" width="64" height="64">
       <span class="want"><b>Play a game</b><i>Steer a boat with the notes you play.</i></span> <span class="name">Wasen</span> <span class="state">Browser game</span></a></li>
+    <li><div class="row soon k-maai">
+      <img class="n" src="img/maai.svg" alt="" width="64" height="64"><img class="d" src="img/maai-day.svg" alt="" width="64" height="64">
+      <span class="want"><b>Fight a duel that writes music</b><i>A samurai follows hoofprints, and every blow that lands is a note.</i></span> <span class="name">Maai</span> <span class="state">Coming soon</span></div></li>
   </ul>
   <section class="rig" id="phrase">
     <h2>A phrase that travels</h2>
@@ -165,7 +168,7 @@ footer div { flex: 1 1 300px; } h3 { font-size: 24px; margin-bottom: 8px; } foot
 </main>
 <footer id="about">
   <div><h3>One at a time</h3><p>The FM-1 holds one firmware. Back up what you want to keep, install another from your browser, and come back whenever you like.</p></div>
-  <div><h3>Free and open</h3><p>GPL-3.0. The firmwares run on Tessera's FM-1 platform, which grew from Melodee by keremimo and Felucca by Leo Kuroshita. M-VAVE has no part in this project.</p></div>
+  <div><h3>Free and open</h3><p>GPL-3.0. The firmwares run on Tessera's FM-1 platform, which grew from Melodee by keremimo and Felucca by Leo Kuroshita. M-VAVE has no part in this project.</p><p>Coded by Claude; designed with love and an obsessive attention to detail.</p></div>
   <div><h3>No FM-1?</h3><p>Play <a href="https://rastapopolix.github.io/tessera/webapp/sim/">Tessera</a> or <a href="https://rastapopolix.github.io/soft-wax/sim/">Soft Wax</a> in your browser, start with <a href="https://rastapopolix.github.io/tessera/plugin/">Cosmati</a>, the plugin, draw voltages for monome crow in <a href="https://rastapopolix.github.io/taccola/">Taccola</a>, or steer the boat in <a href="https://rastapopolix.github.io/wasen/">Wasen</a>.</p></div>
 </footer>
 <div class="boy"><img class="n" src="img/herdboy.png" alt="Theo Dainis's mark: a herdboy riding an ox home"><img class="d" src="img/herdboy-day.png" alt="Theo Dainis's mark: a herdboy riding an ox home"></div>
